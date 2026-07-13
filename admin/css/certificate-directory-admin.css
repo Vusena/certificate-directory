@@ -1,0 +1,99 @@
+/**
+ * All of the CSS for your admin-facing functionality should be
+ * included in this file.
+ */
+.certificate-directory-upload {
+    border: 1px solid #ddd;
+    padding: 15px 25px;
+    background-color: #FFFFFF;
+    margin-top: 15px;
+}
+
+.certificate-directory-table {
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+}
+
+.certificate-directory-table td, .certificate-directory-table th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.certificate-directory-table tr:nth-child(even){background-color: #f2f2f2;}
+
+.certificate-directory-table  tr:hover {background-color: #ddd;}
+
+.certificate-directory-table  th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #777777;
+  color: white;
+}
+
+
+
+
+/* Custom Form Styling */
+form .form-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+form .form-column {
+    width: 50%;
+    padding-right: 2%;
+    box-sizing: border-box;
+}
+
+form .form-column:last-child {
+    padding-right: 0;
+}
+
+form .form-full-column {
+    width: 100%;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="file"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 3px 10px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    height: 100px;
+}
+
+/*form input[type="submit"] {
+    background-color: #0073aa;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    cursor: pointer;
+}
+
+form input[type="submit"]:hover {
+    background-color: #005177;
+}*/
+
+
+
+.tablenav-pages .current-page {
+    min-width: 10px !important;
+    width: auto !important;
+    text-align: center;
+    border: none;
+    background: transparent;
+    pointer-events: none;
+}
+
